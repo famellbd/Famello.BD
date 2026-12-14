@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Famello.BD</title>
+<style>
+body{font-family:Arial,sans-serif;margin:0;background:#f5f7f5;color:#222}
+header{background:#176b52;color:white;text-align:center;padding:20px}
+.hero{text-align:center;padding:35px 10px;background:#e2f2e9}
+.products{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:15px}
+.card{background:white;padding:15px;text-align:center;border-radius:12px}
+.photo{font-size:45px}
+.price{color:#176b52;font-weight:bold}
+button{background:#176b52;color:white;border:0;padding:10px;border-radius:7px}
+footer{text-align:center;background:#176b52;color:white;padding:20px}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Famello.BD</h1>
+<p>এক শপে পরিবারের সকল সমাধান</p>
+</header>
+
+<section class="hero">
+<h2>Welcome to Famello.BD</h2>
+<p>পরিবারের সবার কেনাকাটার বিশ্বস্ত ঠিকানা।</p>
+<button onclick="document.getElementById('products').scrollIntoView()">Shop Now</button>
+</section>
+
+<h2 style="text-align:center">Our Products</h2>
+
+<section class="products" id="products">
+<div class="card">
+<div class="photo">⌚</div>
+<h3>Digital Watch</h3>
+<p class="price">৳850</p>
+<button onclick="alert('Digital Watch selected')">Order Now</button>
+</div>
+
+<div class="card">
+<div class="photo">🎧</div>
+<h3>Wireless Earbuds</h3>
+<p class="price">৳750</p>
+<button onclick="alert('Earbuds selected')">Order Now</button>
+</div>
+
+<div class="card">
+<div class="photo">🧥</div>
+<h3>Winter Poncho</h3>
+<p class="price">৳650</p>
+<button onclick="alert('Poncho selected')">Order Now</button>
+</div>
+
+<div class="card">
+<div class="photo">👗</div>
+<h3>Beautiful Sharee</h3>
+<p class="price">৳1250</p>
+<button onclick="alert('Sharee selected')">Order Now</button>
+</div>
+</section>
+
+<footer>
+<h3>Famello.BD</h3>
+<p>এক শপে পরিবারের সকল সমাধান</p>
+<p>Contact: 01927318534</p>
+</footer>
+
+</body>
+</html>
